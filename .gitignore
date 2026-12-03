@@ -1,0 +1,26 @@
+# Python environments
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.ipynb_checkpoints/
+
+# Downloaded datasets, personal images, model files, and experiment outputs
+**/data/
+**/datasets/
+**/results/
+**/models/
+**/checkpoints/
+**/*.npz
+**/*.npy
+**/*.bdf
+**/*.zip
+**/*.keras
+**/*.h5
+**/*.part
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
